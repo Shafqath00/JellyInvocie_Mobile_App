@@ -1,50 +1,83 @@
-# Welcome to your Expo app 👋
+# JellyInvoice - Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Welcome to the **JellyInvoice** Mobile Application! This is a cross-platform mobile app built with **React Native** and **Expo**, designed to help users manage and generate invoices on the go.
 
-## Get started
+## 🚀 Tech Stack
 
-1. Install dependencies
+- **Framework**: [React Native](https://reactnative.dev/) & [Expo](https://expo.dev/) (Expo Router for navigation)
+- **Styling**: [NativeWind](https://www.nativewind.dev/) (Tailwind CSS for React Native)
+- **State Management**: [Zustand](https://zustand-demo.pmnd.rs/)
+- **Backend/BaaS**: [Firebase](https://firebase.google.com/)
+- **Network Requests**: [Axios](https://axios-http.com/)
+- **PDF Viewing**: `react-native-pdf`
 
+## 📦 Prerequisites
+
+Before you begin, ensure you have the following installed:
+- [Node.js](https://nodejs.org/) (v18 or newer recommended)
+- npm, yarn, or pnpm
+- [Expo CLI](https://docs.expo.dev/more/expo-cli/) (`npm install -g eas-cli`)
+- Android Studio (for Android emulator) or Xcode (for iOS simulator - Mac only)
+- Expo Go app on your physical device (optional, for quick testing)
+
+## 🛠️ Installation & Setup
+
+1. **Clone the repository and navigate to the project directory** (if you haven't already):
+   ```bash
+   git clone <repository-url>
+   cd jellyInvoice/Jellyinvocie
+   ```
+
+2. **Install Dependencies**:
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Environment Variables**:
+   Create a `.env` file in the root of the mobile app directory and configure your environment variables (e.g., Firebase configuration keys, API URLs). *Make sure not to commit sensitive keys to version control!*
 
+4. **Start the Development Server**:
    ```bash
+   npm start
+   # or
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 📱 Running the App
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+After starting the Expo development server, you will see a QR code in your terminal.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **Physical Device**: Open the **Expo Go** app on your iOS or Android device and scan the QR code.
+- **iOS Simulator**: Press `i` in the terminal to open the app in the iOS simulator.
+- **Android Emulator**: Press `a` in the terminal to open the app in the Android emulator.
+- **Web**: Press `w` in the terminal to open the web version.
 
-## Get a fresh project
+## 📁 Project Structure
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+Jellyinvocie/
+├── app/               # Expo Router file-based routing
+├── assets/            # Images, fonts, and other static assets
+├── components/        # Reusable UI components
+├── constants/         # App-wide constants (colors, themes, etc.)
+├── hooks/             # Custom React hooks
+├── scripts/           # Utility scripts
+├── service/           # API calls and external services
+├── typescript/        # TypeScript type definitions
+├── global.css         # Global styling and Tailwind directives
+├── package.json       # Project metadata and dependencies
+├── tailwind.config.js # Tailwind CSS configuration
+└── app.json           # Expo application configuration
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🔐 Security Note
 
-## Learn more
+Please ensure that sensitive files, such as Firebase config JSON files or `.env` files containing API keys, are listed in your `.gitignore` and **never** pushed to a public repository.
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🤝 Contributing
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
